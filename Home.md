@@ -8,3 +8,7 @@
 ## Main Page (Sources)
 
 `https://github.com/EnterpriseExperience/MicUpSource`
+
+## README With More Information About Updates:
+
+`https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
