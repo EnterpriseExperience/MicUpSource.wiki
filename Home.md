@@ -5,7 +5,7 @@
 ## Synapse Z Version (MIC UP):
 `loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/SynapseZ_MICUP.lua"))()`
 
-## Celery Version (MIC UP):
+## Celery Version (MIC UP, MAKE SURE CELERY IS UPDATED, OTHERWISE SCRIPT DOES NOT WORK!):
 `loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/Celery.lua"))()`
 
 ## Main Page (Sources)
@@ -23,5 +23,5 @@ https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstri
 Synapse Z Link:
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringSynapseZ.lua
 
-Celery Link:
+Celery Link (MAKE SURE CELERY IS UPDATED CORRECTLY! OTHERWISE WILL NOT WORK!):
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringCelery.lua
