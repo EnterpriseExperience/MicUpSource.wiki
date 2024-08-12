@@ -12,3 +12,10 @@
 ## README With More Information About Updates:
 
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
+
+Loadstring(s):
+Wave/Celery Link:
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringWaveCelery.lua
+
+Synapse Z Link:
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringSynapseZ.lua
