@@ -1,9 +1,12 @@
-## Mic UP Script Below, Wave/Celery:
+## Wave Version (MIC UP):
 
 `loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/source.lua"))()`
 
 ## Synapse Z Version (MIC UP):
 `loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/SynapseZ_MICUP.lua"))()`
+
+## Celery Version (MIC UP):
+`loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/Celery.lua"))()`
 
 ## Main Page (Sources)
 
