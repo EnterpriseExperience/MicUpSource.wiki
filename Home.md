@@ -1,4 +1,4 @@
-## Wave Version (MIC UP):
+## Wave/Solara Version (MIC UP):
 
 `loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/source.lua"))()`
 
