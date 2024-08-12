@@ -4,3 +4,7 @@
 
 ## Synapse Z Version (MIC UP):
 `loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/SynapseZ_MICUP.lua"))()`
+
+## Main Page (Sources)
+
+`https://github.com/EnterpriseExperience/MicUpSource`
