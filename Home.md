@@ -17,8 +17,11 @@
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
 Loadstring(s):
-Wave/Celery Link:
+Wave Link:
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringWaveCelery.lua
 
 Synapse Z Link:
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringSynapseZ.lua
+
+Celery Link:
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringCelery.lua
