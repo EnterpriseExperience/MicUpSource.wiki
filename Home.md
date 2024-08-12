@@ -18,7 +18,7 @@
 
 Loadstring(s):
 Wave Link:
-https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringWaveCelery.lua
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringWave.lua
 
 Synapse Z Link:
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringSynapseZ.lua
