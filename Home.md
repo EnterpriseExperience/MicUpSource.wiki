@@ -17,7 +17,7 @@
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
 Loadstring(s):
-Wave Link:
+Wave/Solara Link:
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringWave.lua
 
 Synapse Z Link:
