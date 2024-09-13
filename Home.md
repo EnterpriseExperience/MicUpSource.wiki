@@ -1,6 +1,6 @@
 ## MIC UP Loadstring (LIVE VERSION ALL EXECUTORS, OUT NOW!):
 
-`loadstring(game:HttpGet(('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/getsource')))()`
+`loadstring(game:HttpGet(('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/CopySource.lua')))()`
 
 ## Main Page (Sources, And Loadstring)
 
@@ -11,4 +11,4 @@
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
 Loadstring(s) (LIVE VERSION OUT NOW!):
-https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/getloadstring
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/CopyLoadstring.lua
