@@ -1,14 +1,8 @@
-## Wave/Solara Version (MIC UP):
+## MIC UP Loadstring (LIVE VERSION ALL EXECUTORS, OUT NOW!):
 
-`loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/source.lua"))()`
+`loadstring(game:HttpGet(('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/thesource')))()`
 
-## Synapse Z Version (MIC UP):
-`loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/SynapseZ_MICUP.lua"))()`
-
-## Celery Version (MIC UP, MAKE SURE CELERY IS UPDATED, OTHERWISE SCRIPT DOES NOT WORK!):
-`loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/Celery.lua"))()`
-
-## Main Page (Sources)
+## Main Page (Sources, And Loadstring)
 
 `https://github.com/EnterpriseExperience/MicUpSource`
 
@@ -16,12 +10,5 @@
 
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
-Loadstring(s):
-Wave/Solara Link:
-https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringWave.lua
-
-Synapse Z Link:
-https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringSynapseZ.lua
-
-Celery Link (MAKE SURE CELERY IS UPDATED CORRECTLY! OTHERWISE WILL NOT WORK!):
-https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstringCelery.lua
+Loadstring(s) (LIVE VERSION OUT NOW!):
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/loadstring.lua
