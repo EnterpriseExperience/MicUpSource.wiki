@@ -11,4 +11,4 @@
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
 Loadstring(s) (LIVE VERSION OUT NOW!):
-https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/MICLoadstring.lua
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/doLoadingString
