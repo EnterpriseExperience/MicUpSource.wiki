@@ -12,3 +12,5 @@
 
 Loadstring(s) (LIVE VERSION OUT NOW!):
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/bruhLoadstring
+
+## Make Sure To Star This Repo!
