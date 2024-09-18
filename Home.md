@@ -10,7 +10,7 @@
 
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
-Loadstring(s) (LIVE VERSION OUT NOW!):
+Loadstring(s) (V3 VERSION, GOING LIVE!):
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/bruhLoadstring
 
 ## Make Sure To Star This Repo!
