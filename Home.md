@@ -1,4 +1,4 @@
-## MIC UP Loadstring (LIVE VERSION ALL EXECUTORS, OUT NOW!):
+## MIC UP Loadstring (V3 VERSION!, ALL EXECUTORS!, BETA!):
 
 `loadstring(game:HttpGet(('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/doMICUP')))()`
 
