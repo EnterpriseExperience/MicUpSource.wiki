@@ -1,6 +1,6 @@
 ## MIC UP Loadstring (V3 VERSION!, ALL EXECUTORS!, BETA!):
 
-`loadstring(game:HttpGet(('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/doMICUP')))()`
+`loadstring(game:HttpGet(('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/v5-BETA')))()`
 
 ## Main Page (Sources, And Loadstring)
 
@@ -11,6 +11,6 @@
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
 Loadstring Link(s), (For Mobile):
-https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/main/bruhLoadstring
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/BETA-Loading
 
 ## Make Sure To Star This Repo!
