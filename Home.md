@@ -1,6 +1,6 @@
 ## MIC UP Loadstring (V5 VERSION!, ALL EXECUTORS!, BETA!):
 
-`loadstring(game:HttpGet(('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/retrieve_branch_version.lua')))()`
+[MIC UP Loadstring](loadstring(game:HttpGet(('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/retrieve_branch_version.lua')))())
 
 ## Main Page (Sources, And Loadstring)
 
