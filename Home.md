@@ -1,12 +1,8 @@
-## MIC UP Loadstring (V5 VERSION!, ALL EXECUTORS!, BETA!):
-
-```lua
-loadstring(game:HttpGet(('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/retrieve_branch_version.lua')))()
-```
+## MIC UP Loadstring (V7 VERSION!, SUPPORTS ALL EXECUTORS!):
 
 ## Main Page (Sources, And Loadstring)
 
-`https://github.com/EnterpriseExperience/MicUpSource`
+https://github.com/EnterpriseExperience/MicUpSource
 
 ## README With More Information About Updates:
 
@@ -26,7 +22,5 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 -- Emotes GUI
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/EmotesGUI'))()
 ```
-
-https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/v6-no-config-loadstring
 
 ## Make Sure To Star This Repo!
