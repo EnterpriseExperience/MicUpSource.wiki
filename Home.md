@@ -12,9 +12,20 @@ loadstring(game:HttpGet(('https://raw.githubusercontent.com/EnterpriseExperience
 
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
-Link(s), (For Mobile):
+```lua
+-- Infinite Yield Premium
+loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/crazyDawg/main/InfYieldOther.lua", true))()
+```
 
-https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/new-loadstring
+```lua
+-- System Broken
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/SystemBroken/refs/heads/main/source'))()
+```
+
+```lua
+-- Emotes GUI
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/EmotesGUI'))()
+```
 
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/v6-no-config-loadstring
 
