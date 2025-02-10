@@ -1,4 +1,4 @@
-**Current Version: V7**
+**Current Build: V7**
 
 ## Main Page (Sources, And Loadstring)
 
