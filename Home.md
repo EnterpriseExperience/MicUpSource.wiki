@@ -1,4 +1,4 @@
-## MIC UP Loadstring (V7 VERSION!, SUPPORTS ALL EXECUTORS!):
+**V7**
 
 ## Main Page (Sources, And Loadstring)
 
