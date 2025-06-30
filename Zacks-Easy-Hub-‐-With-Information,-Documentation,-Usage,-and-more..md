@@ -38,4 +38,9 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Tower_Of_Misery_ScriptHub.lua'))()
 ```
 
+```lua
+-- Life Together RP
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/LifeTogether_RP.lua'))()
+```
+
 ## Make Sure To Star This Repo!
