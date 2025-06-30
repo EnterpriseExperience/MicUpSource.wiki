@@ -28,7 +28,7 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/EmotesGUI'))()
 ```
 
-## My Other Script Hubs for games: ##
+## My other ScriptHubs for other games: ##
 ```lua
 -- Ultimate Driving Hub
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Ultimate_Driving_Hub.lua'))()
