@@ -4,7 +4,7 @@
 
 https://github.com/EnterpriseExperience/MicUpSource
 
-## README ##:
+## README:
 
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
