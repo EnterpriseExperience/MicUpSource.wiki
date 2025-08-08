@@ -1,4 +1,4 @@
-**Current Build: [V9]**
+**Current Build: [V10]**
 
 ## Main Page (Sources, And Loadstring)
 
@@ -43,6 +43,16 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 ```lua
 -- Life Together RP
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/LifeTogether_RP.lua'))()
+```
+
+```lua
+-- Player Or AI
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Player_Or_AI.lua'))()
+```
+
+```lua
+-- Main Street RP
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Main_Street_RP.lua'))()
 ```
 
 ## Make Sure To Star This Repo!
