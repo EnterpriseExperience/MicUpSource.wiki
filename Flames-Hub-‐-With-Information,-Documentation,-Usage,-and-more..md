@@ -4,7 +4,7 @@
 
 https://github.com/EnterpriseExperience/MicUpSource
 
-## README With More Information About Updates:
+## README ##:
 
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
@@ -27,37 +27,6 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 ```lua
 -- Emotes GUI
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/EmotesGUI'))()
-```
-
-## My other ScriptHubs for other games: ##
-```lua
--- Ultimate Driving Hub
-loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Ultimate_Driving_Hub.lua'))()
-```
-
-```lua
--- Tower Of Misery Hub
-loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Tower_Of_Misery_ScriptHub.lua'))()
-```
-
-```lua
--- Life Together RP
-loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/LifeTogether_RP.lua'))()
-```
-
-```lua
--- Hide And Seek Extreme
-loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Hide_And_Seek_Extreme.lua'))()
-```
-
-```lua
--- Player Or AI
-loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Player_Or_AI.lua'))()
-```
-
-```lua
--- Main Street RP
-loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Main_Street_RP.lua'))()
 ```
 
 ## Make sure to star/favorite us!
