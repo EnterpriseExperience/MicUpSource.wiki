@@ -8,7 +8,7 @@ https://github.com/EnterpriseExperience/MicUpSource
 
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
-## My main MIC UP and Universal scripts: ##
+## My MIC UP and Universal scripts: ##
 ```lua
 -- Main Loadstring
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/retrieve_branch_version.lua'))()
