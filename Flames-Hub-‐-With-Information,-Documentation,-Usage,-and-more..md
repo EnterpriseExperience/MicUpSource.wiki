@@ -60,4 +60,4 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Main_Street_RP.lua'))()
 ```
 
-## Make Sure To Star This Repo!
+## Make sure to star/favorite us!
