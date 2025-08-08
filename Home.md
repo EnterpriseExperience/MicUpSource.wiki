@@ -1,1 +1,38 @@
-Welcome to the MicUpSource wiki!
+## Main Page: ##
+https://github.com/EnterpriseExperience/MicUpSource
+
+
+
+## Script sources: ##
+-- UI Library (Current, Rayfield) --
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/GetUILibrary
+
+-- Script Hub --
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/retrieve_branch_version.lua
+
+-- Infinite Yield Premium --
+https://raw.githubusercontent.com/EnterpriseExperience/crazyDawg/main/InfYieldOther.lua
+
+-- Modified System Broken --
+https://raw.githubusercontent.com/EnterpriseExperience/SystemBroken/refs/heads/main/source
+
+-- ALL Roblox Emotes GUI --
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/EmotesGUI
+
+-- Ultimate Driving --
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Ultimate_Driving_Hub.lua
+
+-- Tower Of Misery --
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Tower_Of_Misery_ScriptHub.lua
+
+-- Life Together RP --
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/LifeTogether_RP.lua
+
+-- Hide And Seek Extreme --
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Hide_And_Seek_Extreme.lua
+
+-- Player Or AI --
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Player_Or_AI.lua
+
+-- Main Street RP --
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Main_Street_RP.lua
