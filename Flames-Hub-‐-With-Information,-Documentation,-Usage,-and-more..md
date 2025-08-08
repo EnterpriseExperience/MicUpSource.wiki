@@ -10,22 +10,22 @@ https://github.com/EnterpriseExperience/MicUpSource
 
 ## My 🔊 MIC UP 🔊 and Universal scripts: ##
 ```lua
--- Main Loadstring
+-- Main Loadstring --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/retrieve_branch_version.lua'))()
 ```
 
 ```lua
--- Infinite Yield Premium
+-- Infinite Yield Premium --
 loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/crazyDawg/main/InfYieldOther.lua", true))()
 ```
 
 ```lua
--- System Broken
+-- System Broken --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/SystemBroken/refs/heads/main/source'))()
 ```
 
 ```lua
--- Emotes GUI
+-- Emotes GUI --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/EmotesGUI'))()
 ```
 
