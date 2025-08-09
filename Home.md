@@ -40,3 +40,6 @@ https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/ma
 
 -- Main Street RP --
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Main_Street_RP.lua
+
+-- Southwest Florida Beta --
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Southwest_Florida.lua
