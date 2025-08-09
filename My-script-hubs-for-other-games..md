@@ -12,30 +12,30 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 
 ## LIFE TOGETHER RP ##
 ```lua
--- Life Together RP --
+-- Life Together RP Hub --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/LifeTogether_RP.lua'))()
 ```
 
 ## HIDE AND SEEK EXTREME ##
 ```lua
--- Hide And Seek Extreme --
+-- Hide And Seek Extreme Hub --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Hide_And_Seek_Extreme.lua'))()
 ```
 
 ## PLAYER OR AI ##
 ```lua
--- Player Or AI --
+-- Player Or AI Hub --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Player_Or_AI.lua'))()
 ```
 
 ## MAIN STREET RP ##
 ```lua
--- Main Street RP --
+-- Main Street RP Hub --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Main_Street_RP.lua'))()
 ```
 
 ## SOUTHWEST FLORIDA BETA ##
 ```lua
--- Southwest Florida Beta --
+-- Southwest Florida Beta Hub --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Southwest_Florida.lua'))()
 ```
