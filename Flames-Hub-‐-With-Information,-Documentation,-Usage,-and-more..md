@@ -16,6 +16,7 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 
 ## Script Hub (For Games): ##
 ```lua
+-- View all games here: https://github.com/EnterpriseExperience/MicUpSource/wiki --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Script_Loader_Menu.lua'))()
 ```
 
