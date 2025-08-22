@@ -36,4 +36,4 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/EmotesGUI'))()
 ```
 
-## Make sure to star/favorite us!
+## LICENSED FOR OFFICIAL USE ONLY. ##
