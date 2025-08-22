@@ -8,10 +8,15 @@ https://github.com/EnterpriseExperience/MicUpSource
 
 `https://github.com/EnterpriseExperience/MicUpSource/blob/main/README.md`
 
-## My 🔊 MIC UP 🔊 and Universal scripts: ##
+## My universal script hub: ##
 ```lua
 -- Main Loadstring --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/retrieve_branch_version.lua'))()
+```
+
+## Script Hub (For Games): ##
+```lua
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Script_Loader_Menu.lua'))()
 ```
 
 ```lua
