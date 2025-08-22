@@ -7,7 +7,7 @@ https://github.com/EnterpriseExperience/MicUpSource
 -- UI Library (Current, Rayfield) --
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/GetUILibrary
 
--- Script Hub --
+-- Universal Script Hub --
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/retrieve_branch_version.lua
 
 -- Infinite Yield Premium --
