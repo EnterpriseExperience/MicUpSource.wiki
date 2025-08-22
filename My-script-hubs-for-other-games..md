@@ -39,3 +39,9 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 -- Southwest Florida Beta Hub --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Southwest_Florida.lua'))()
 ```
+
+## DRIVING EMPIRE ##
+```lua
+-- Driving Empire Hub --
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Driving_Empire.lua'))()
+```
