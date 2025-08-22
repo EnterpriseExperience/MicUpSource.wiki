@@ -43,3 +43,6 @@ https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/ma
 
 -- Southwest Florida Beta --
 https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Southwest_Florida.lua
+
+-- Driving Empire --
+https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Driving_Empire.lua
