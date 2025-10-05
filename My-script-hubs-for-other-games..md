@@ -45,3 +45,8 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 -- Driving Empire Hub --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Driving_Empire.lua'))()
 ```
+
+## LIFE TOGETHER (FE ADMIN) ##
+```lua
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/LifeTogether_RP_Admin.lua'))()
+```
