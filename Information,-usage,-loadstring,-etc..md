@@ -41,4 +41,14 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/OrionLibraryReWrittenCelery/refs/heads/main/grab_file_performance"))()
 ```
 
+```lua
+-- Synapse X Stream Sniper GUI (revamped). --
+loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/SynX_Working_Stream_Sniper.lua"))()
+```
+
+```lua
+-- Streamer Mode GUI --
+loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Streamer_Mode.lua"))()
+```
+
 ## LICENSED FOR OFFICIAL USE ONLY. ##
