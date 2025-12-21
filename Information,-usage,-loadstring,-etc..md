@@ -56,4 +56,9 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/
 loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/New_VC_Bypass.lua"))()
 ```
 
+```lua
+-- Sword reach script GUI. --
+loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/SwordReachScript.lua"))()
+```
+
 ## LICENSED FOR OFFICIAL USE ONLY. ##
