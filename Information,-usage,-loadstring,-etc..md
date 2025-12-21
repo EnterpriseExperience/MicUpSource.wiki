@@ -51,4 +51,9 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/
 loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Streamer_Mode.lua"))()
 ```
 
+```lua
+-- Voice Chat unsuspend/unbanner (automatic). --
+loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/New_VC_Bypass.lua"))()
+```
+
 ## LICENSED FOR OFFICIAL USE ONLY. ##
