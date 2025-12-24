@@ -62,3 +62,9 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/
 -- Mega Fun Obby --
 loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/MegaFunObby.lua"))()
 ```
+
+## Catalog Avatar Creator ##
+```lua
+-- Catalog Avatar Creator --
+loadstring(game:HttpGet("https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/CatalogAvatarCreator.lua"))()
+```
