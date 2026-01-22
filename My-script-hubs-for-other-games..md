@@ -10,7 +10,7 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/Tower_Of_Misery_ScriptHub.lua'))()
 ```
 
-## LIFE TOGETHER RP Script Hub (shutting down soon). ##
+## LIFE TOGETHER RP Script Hub (shut down). ##
 ```lua
 -- Life Together RP Hub --
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EnterpriseExperience/MicUpSource/refs/heads/main/LifeTogether_RP.lua'))()
